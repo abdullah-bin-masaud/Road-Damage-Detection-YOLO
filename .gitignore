@@ -9,3 +9,4 @@ __pycache__/
 yolo11n*.pt
 !models/*.pt
 .venv/
+results/train_console.log
