@@ -1,0 +1,32 @@
+{
+  "E1_baseline": {
+    "train_images": 62,
+    "box_precision": 0.979,
+    "box_recall": 0.429,
+    "box_mAP50": 0.586,
+    "box_mAP50_95": 0.315,
+    "mask_mAP50": 0.609,
+    "mask_mAP50_95": 0.348,
+    "train_minutes_cpu": 24.9
+  },
+  "E2_augmented": {
+    "train_images": 62,
+    "box_precision": 0.798,
+    "box_recall": 0.754,
+    "box_mAP50": 0.769,
+    "box_mAP50_95": 0.44,
+    "mask_mAP50": 0.814,
+    "mask_mAP50_95": 0.478,
+    "train_minutes_cpu": 27.0
+  },
+  "E3_half_data": {
+    "train_images": 31,
+    "box_precision": 0.521,
+    "box_recall": 0.519,
+    "box_mAP50": 0.512,
+    "box_mAP50_95": 0.234,
+    "mask_mAP50": 0.455,
+    "mask_mAP50_95": 0.209,
+    "train_minutes_cpu": 10.5
+  }
+}

@@ -1,0 +1,11 @@
+data/raw/
+data/yolo*/
+runs/
+outputs/
+*.cache
+__pycache__/
+.pytest_cache/
+*.onnx
+yolo11n*.pt
+!models/*.pt
+.venv/

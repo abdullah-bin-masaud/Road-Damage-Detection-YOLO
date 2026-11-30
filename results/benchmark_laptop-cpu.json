@@ -1,0 +1,14 @@
+{
+  "device": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel (Windows)",
+  "imgsz": 512,
+  "pytorch": {
+    "mean_ms": 78.0,
+    "p95_ms": 83.0,
+    "fps": 12.8
+  },
+  "onnxruntime": {
+    "mean_ms": 80.2,
+    "p95_ms": 89.4,
+    "fps": 12.5
+  }
+}

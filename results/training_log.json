@@ -1,0 +1,17 @@
+{
+  "E1_baseline": {
+    "minutes": 24.9,
+    "epochs": 60,
+    "train_images": 62
+  },
+  "E2_augmented": {
+    "minutes": 27.0,
+    "epochs": 60,
+    "train_images": 62
+  },
+  "E3_half_data": {
+    "minutes": 10.5,
+    "epochs": 60,
+    "train_images": 31
+  }
+}
