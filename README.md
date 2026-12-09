@@ -28,7 +28,7 @@ What the experiments show:
 - **Data size still matters**: halving the training set cut mask mAP50 from 0.81 to 0.46, so the next step is
   more data, not a bigger model.
 - All runs use the same seed, split, model (YOLO11n-seg, COCO-pretrained, 2.8 M parameters), 60 epochs at
-  512 px, trained on a laptop CPU (Intel i7-10610U). Training curves: [docs/training_curves.png](docs/training_curves.png).
+  512 px, trained on a laptop CPU (Intel i7-10610U). Training curves: [results/E2_augmented_results.png](results/E2_augmented_results.png).
 
 **Speed** (same laptop CPU, 512 px, `scripts/export_and_benchmark.py`): PyTorch 78 ms (12.8 FPS),
 ONNX Runtime 80 ms (12.5 FPS). Jetson Nano and Raspberry Pi 4 instructions are in [`deploy/`](deploy/); the
